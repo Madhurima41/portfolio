@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Mummadi Madhurima – Portfolio" />
+  <title>Mummadi Madhurima – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fdfdfd;
+      --panel: #ffffff;
+      --muted: #555;
+      --text: #1a1a1a;
+      --brand: #0d9488; /* teal */
+      --brand-2: #14b8a6;
+      --card: #ffffff;
+      --radius: 16px;
+      --shadow: 0 6px 18px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid #e5e7eb}
+    .nav-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 16px}
+    .logo{font-weight:800;color:var(--brand)}
+    .nav a{margin-left:18px;color:var(--muted)}
+    .nav a.active,.nav a:hover{color:var(--text)}
+
+    section{max-width:1100px;margin:0 auto;padding:80px 16px;scroll-margin-top:90px}
+    h1,h2,h3{margin:0 0 14px}
+    h1{font-size:clamp(28px,4vw,40px)}
+    h2{font-size:clamp(24px,3vw,34px);color:var(--brand);margin-bottom:20px}
+    p{color:var(--muted);line-height:1.7}
+
+    #career,#projects,#education,#skills,#certifications,#softskills,#contact{border-bottom:1px solid #eee}
+
+    .card{background:var(--card);border:1px solid #e5e7eb;border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:20px}
+    .card h3{color:var(--brand);margin-bottom:8px}
+    .meta{font-size:14px;color:var(--muted);margin-top:8px}
+
+    footer{border-top:1px solid #e5e7eb;padding:30px 16px;color:#6b7280;text-align:center}
+
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#ccfbf1;border:1px solid #99f6e4;color:#0f766e;font-size:12px;margin:4px}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="logo">Madhurima</div>
+      <nav>
+        <a href="#career">Career</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#softskills">Professional Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="career">
+    <h2>Career Objective</h2>
+    <div class="card">
+      <p>To begin my professional journey in a challenging entry-level role where I can apply my skills and knowledge, learn continuously, and contribute to the organization’s success through hard work, dedication, and creative thinking.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Theft Detection Using Raspberry Pi</h3>
+      <p>Designed a security system using PIR sensors to detect intrusion and trigger alarms with buzzer and lights. Captured intruder images via camera and sent SMS alerts through GSM module for immediate response. Ensured uninterrupted functionality with battery backup and adaptor.</p>
+    </div>
+    <div class="card">
+      <h3>Smart Crop Irrigation</h3>
+      <p>Implemented IoT sensors (DHT11, YL-69) for monitoring temperature, humidity, and soil moisture. Applied machine learning (KNN) to analyze data and automate irrigation schedules, optimizing water usage and reducing labor costs.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>B.Tech – Electronics and Communication Engineering</h3>
+      <p>Vel Tech Dr. Rangarajan Dr. Sakunthala Engineering College</p>
+      <p class="meta">2022 – 2026 • CGPA: 8.5</p>
+    </div>
+    <div class="card">
+      <h3>Intermediate Education (XII)</h3>
+      <p>Sri Chaitanya Junior College</p>
+      <p class="meta">2021 – 2022 • CGPA: 90.3</p>
+    </div>
+    <div class="card">
+      <h3>Secondary School Education (X)</h3>
+      <p>Sri Vani (E.M) High School</p>
+      <p class="meta">2019 – 2020 • CGPA: 95.3</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card">
+      <p>
+        <span class="pill">Java</span>
+        <span class="pill">SQL</span>
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">MySQL</span>
+        <span class="pill">Eclipse</span>
+        <span class="pill">VS Code</span>
+        <span class="pill">MySQL Workbench</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+      <p>Certified in Java Programming Course (Jan 2025 – May 2025)</p>
+    </div>
+    <div class="card">
+      <p>Sensors and Actuators (Jan 2025 – Apr 2025)</p>
+    </div>
+    <div class="card">
+      <p>Robotics and Applications Training Workshop (Mar 2023)</p>
+    </div>
+    <div class="card">
+      <p>Basic Construction Materials (Jan 2025 – May 2025)</p>
+    </div>
+  </section>
+
+  <section id="softskills">
+    <h2>Professional Skills</h2>
+    <div class="card">
+      <p>
+        <span class="pill">Excellent Interpersonal Skills</span>
+        <span class="pill">Adaptability</span>
+        <span class="pill">Leadership</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <p><strong>Name:</strong> Mummadi Madhurima</p>
+      <p><strong>Phone:</strong> <a href="tel:+916304447449">+91 63044 47449</a></p>
+      <p><strong>Email:</strong> <a href="mailto:madhurimareddy91@gmail.com">madhurimareddy91@gmail.com</a></p>
+      <p><strong>Location:</strong> Tadipatri, India</p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Mummadi Madhurima. All rights reserved.
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('header nav a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+    const onScroll = () => {
+      const y = window.scrollY + 100;
+      sections.forEach((sec, i) => {
+        const top = sec.offsetTop, bottom = top + sec.offsetHeight;
+        links[i].classList.toggle('active', y >= top && y < bottom);
+      });
+    };
+    window.addEventListener('scroll', onScroll); onScroll();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
